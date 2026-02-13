@@ -1,0 +1,173 @@
+/* Estilos generales */
+body {
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+}
+
+/* usuario navbar */
+
+.dropdown .no-link-style {
+	color: #fff; /* Color blanco */
+	text-decoration: none; /* Sin subrayado */
+}
+
+.dropdown .no-link-style:hover {
+	color: #fff; /* Mantener el color blanco al pasar el mouse */
+}
+
+.dropdown-menu .logout-button {
+	background: none; 
+	border: none; 
+	padding: 0; 
+	margin: 0; 
+	color: #fff; 
+	text-decoration: none;
+}
+
+.dropdown-menu .logout-button:hover {
+	color: #ccc; /* Cambia el color al pasar el mouse si es necesario */
+}
+
+
+/* Navbar */
+.navbar-spec {
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: center;
+	justify-content: space-between;
+	/* Cambiado de 'center' a 'space-between' */
+	padding-bottom: 30px;
+}
+
+.items-nav {
+	margin-right: 19%;
+}
+
+
+nav li {
+	padding: 0 10px;
+}
+
+.content-nav {
+	padding: 0 20px;
+	/* Ajusta el padding para pantallas pequeñas */
+	height: 100%;
+	width: 100%;
+}
+
+.icons {
+	margin-right: 19% !important;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #fff;
+	width: 100%;
+}
+
+.icons svg {
+	margin: 0 10px;
+}
+
+/*Fin navbar*/
+
+
+
+
+.content{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background: linear-gradient(to right, #bdc3c7, #8898a8); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+.carousel{
+	padding: 40px 0;
+	width: 60%;
+}
+
+
+.options{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 200px;
+	padding: 40px;
+	text-align: center;
+}
+
+.options > a{
+	padding: 60px;
+	border: 2px solid rgb(0, 0, 0);
+	background: #00000054;
+	text-decoration: none;
+	color: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Estilos del footer */
+footer {
+    background-color: #00000054;
+    color: #fff;
+    text-align: center;
+    padding: 28px 180px;
+    color: #fff;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+footer .links {
+    display: inline-block;
+    vertical-align: top;
+    margin: 10px 150px;
+}
+
+footer .links h4 {
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+footer .links ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+footer .links ul li {
+    margin-bottom: 5px;
+}
+
+footer .links ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer .links ul li a:hover {
+    text-decoration: underline;
+}
+
+/*Fin footer*/

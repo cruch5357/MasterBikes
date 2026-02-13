@@ -1,0 +1,221 @@
+/* Estilos generales */
+body {
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+    background: linear-gradient(to right, #bdc3c7, #8898a8); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+
+/* Navbar */
+.navbar-spec {
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: center;
+	justify-content: space-between;
+	/* Cambiado de 'center' a 'space-between' */
+	padding-bottom: 30px;
+}
+
+.items-nav {
+	margin-right: 19%;
+}
+
+
+nav li {
+	padding: 0 10px;
+}
+
+.content-nav {
+	padding: 0 20px;
+	/* Ajusta el padding para pantallas pequeñas */
+	height: 100%;
+	width: 100%;
+}
+
+.icons {
+	margin-right: 19% !important;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #fff;
+	width: 100%;
+}
+
+.icons svg {
+	margin: 0 10px;
+}
+
+/*Fin navbar*/
+
+/*container*/
+.content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: center;
+    margin: 50px;
+    height: 59.1vh;
+}
+
+.container {
+    border-radius: 15px;
+    box-shadow: 0px 0px 55px #fff2 !important;
+    padding: 20px;
+    max-width: 700px !important;
+    margin-top: 10px;
+    height: auto;
+    box-sizing: content-box;
+}
+
+h4 {
+    text-align: center;
+    margin-top: 0;
+    color: #007bff;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input[type="email"],
+form input[type="password"] {
+    width: calc(100% - 16px);
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ced4da;
+    background-color: #d0d0d0;
+    border-radius: 50px;
+    box-sizing: border-box;
+}
+
+input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+
+.btn-primary {
+    background-color: #000;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 20px;
+    cursor: pointer;
+    width: 100%;
+    display: block;
+    font-size: 18px;
+}
+
+.btn-primary:hover {
+    box-shadow: 3px 0px 30px #0009;
+}
+
+.additional-links {
+    text-align: right;
+}
+
+.additional-links a {
+    color: #000;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.additional-links a:hover {
+    text-decoration: underline;
+}
+
+/* Estilos del footer */
+footer {
+    background-color: #00000054;
+    color: #fff;
+    text-align: center;
+    padding: 28px 180px;
+    color: #fff;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+footer .links {
+    display: inline-block;
+    vertical-align: top;
+    margin: 10px 150px;
+}
+
+footer .links h4 {
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+footer .links ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+footer .links ul li {
+    margin-bottom: 5px;
+}
+
+footer .links ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer .links ul li a:hover {
+    text-decoration: underline;
+}
+
+/*Fin footer*/
+
+
+
+
+
+/* Estilos para dispositivos de tamaño mediano y más grandes */
+
+/* Estilos para dispositivos más pequeños */
+@media (max-width: 767px) {
+
+    /* Contenedor Principal */
+    .container {
+        max-width: 100%;
+        padding: 0 20px;
+        /* Ajusta el padding para pantallas pequeñas */
+        overflow-x: hidden;
+        /* Evita el desbordamiento horizontal */
+    }
+
+    /* Navbar */
+    .navbar-spec {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .items-nav {
+        margin-right: 0;
+    }
+
+    .navbar-toggler {
+        order: -1;
+    }
+
+    /* Filtros y Productos */
+    .col-md-3 {
+        width: 100%;
+    }
+
+    .col-md-9 {
+        width: 100%;
+    }
+
+    /* Modal de Subir Juegos */
+    .modal-dialog {
+        max-width: 100%;
+    }
+
+    /* Footer */
+    footer .links {
+        margin: 10px 0;
+    }
+}

@@ -1,0 +1,299 @@
+/* Estilos generales */
+body {
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+	background: linear-gradient(to right, #bdc3c7, #8898a8); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+body a{
+	text-decoration: none;
+	color: #fff !important;
+}
+
+
+/* Navbar */
+.navbar-spec {
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: center;
+	justify-content: space-between;
+	/* Cambiado de 'center' a 'space-between' */
+	padding-bottom: 30px;
+}
+
+.items-nav {
+	margin-right: 19%;
+}
+
+
+nav li {
+	padding: 0 10px;
+}
+
+.content-nav {
+	padding: 0 20px;
+	/* Ajusta el padding para pantallas pequeñas */
+	height: 100%;
+	width: 100%;
+}
+
+.icons {
+	margin-right: 19% !important;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #fff;
+	width: 100%;
+}
+
+.icons svg {
+	margin: 0 10px;
+}
+
+/*Fin navbar*/
+
+
+
+
+main {
+	max-width: 800px;
+	width: 90%;
+	margin: auto;
+	padding: 40px;
+}
+
+.formulario {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 10px;
+}
+
+.formulario__label {
+	display: block;
+	font-weight: 700;
+	padding: 10px;
+	cursor: pointer;
+}
+
+.formulario__grupo-input {
+	position: relative;
+}
+
+.formulario__input {
+	width: 100%;
+	background: #d0d0d0;
+	border: 3px solid transparent;
+	border-radius: 3px;
+	height: 45px;
+	line-height: 45px;
+	padding: 0 40px 0 10px;
+	transition: .3s ease all;
+}
+
+.formulario__input:focus {
+	border: 3px solid #000;
+	outline: none;
+	box-shadow: 3px 0px 30px rgba(163, 163, 163, 0.4);
+}
+
+.formulario__input-error {
+	font-size: 12px;
+	margin-bottom: 0;
+	display: none;
+}
+
+.formulario__input-error-activo {
+	display: block;
+}
+
+.formulario__validacion-estado {
+	position: absolute;
+	right: 10px;
+	bottom: 12px;
+	z-index: 100;
+	font-size: 16px;
+	opacity: 0;
+}
+
+.formulario__checkbox {
+	margin-right: 10px;
+}
+
+.formulario__grupo-terminos {
+	position: fixed;
+	text-align: center;
+}
+
+.formulario__mensaje,
+.formulario__grupo-btn-enviar {
+	grid-column: span 2;
+}
+
+.formulario__mensaje {
+	height: 45px;
+	line-height: 45px;
+	background: #F66060;
+	padding: 0 15px;
+	border-radius: 3px;
+	display: none;
+}
+
+.formulario__mensaje-activo {
+	display: block;
+}
+
+.formulario__mensaje p {
+	margin: 0;
+}
+
+.formulario__grupo-btn-enviar {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.formulario__btn {
+	height: 45px;
+	line-height: 45px;
+	width: 30%;
+	background: #000;
+	color: #fff;
+	font-weight: bold;
+	border: none;
+	border-radius: 3px;
+	cursor: pointer;
+	transition: .1s ease all;
+}
+
+.formulario__btn:hover {
+	box-shadow: 3px 0px 30px rgba(163, 163, 163, 5);
+}
+
+.formulario__mensaje-exito {
+	font-size: 14px;
+	color: #02677F;
+	display: none;
+}
+
+.formulario__mensaje-exito-activo {
+	display: block;
+}
+
+/* ----- -----  Estilos para Validacion ----- ----- */
+.formulario__grupo-correcto .formulario__validacion-estado {
+	color: #0075FF;
+	opacity: 1;
+}
+
+.formulario__grupo-incorrecto .formulario__label {
+	color: #bb2929;
+}
+
+.formulario__grupo-incorrecto .formulario__validacion-estado {
+	color: #bb2929;
+	opacity: 1;
+}
+
+.formulario__grupo-incorrecto .formulario__input {
+	border: 3px solid #bb2929;
+}
+
+
+/* Estilos para el modal de éxito */
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed; /* Posición fija */
+    z-index: 1; /* En frente de otros elementos */
+    left: 0;
+    top: 0;
+    width: 100%; /* Anchura total de la pantalla */
+    height: 100%; /* Altura total de la pantalla */
+    overflow: auto; /* Permite el scroll si es necesario */
+    background-color: rgba(0, 0, 0, 0.4); /* Fondo negro con opacidad */
+    display: flex; /* Usar flexbox para centrar */
+    align-items: center; /* Centrar verticalmente */
+    justify-content: center; /* Centrar horizontalmente */
+}
+
+.modal-content {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+    background-color: #fefefe; /* Fondo blanco */
+    padding: 20px; /* Espaciado interno */
+    border: 1px solid #888; /* Borde gris */
+    width: 80%; /* Ancho del modal */
+    max-width: 400px; /* Ancho máximo del modal */
+    text-align: center; /* Texto centrado */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Sombra para darle profundidad */
+    position: relative; /* Necesario para el posicionamiento del botón de cierre */
+}
+
+
+
+.close {
+    color: #aaa; /* Color gris claro */
+    position: absolute; /* Posicionamiento absoluto */
+    top: 10px; /* Desplazamiento desde la parte superior */
+    right: 10px; /* Desplazamiento desde la derecha */
+    font-size: 28px; /* Tamaño de la fuente */
+    font-weight: bold; /* Negrita */
+}
+
+.close:hover,
+.close:focus {
+    color: black; /* Cambiar a negro al pasar el mouse o enfocar */
+    text-decoration: none; /* Sin subrayado */
+    cursor: pointer; /* Manita de cursor */
+}
+
+
+
+
+
+
+
+/* Estilos del footer */
+footer {
+    background-color: #00000054;
+    color: #fff;
+    text-align: center;
+    padding: 28px 180px;
+    color: #fff;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+footer .links {
+    display: inline-block;
+    vertical-align: top;
+    margin: 10px 150px;
+}
+
+footer .links h4 {
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+footer .links ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+footer .links ul li {
+    margin-bottom: 5px;
+}
+
+footer .links ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer .links ul li a:hover {
+    text-decoration: underline;
+}
+
+/*Fin footer*/
