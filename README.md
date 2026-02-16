@@ -29,6 +29,10 @@ Aplicar conocimientos de:
 - Integración frontend + backend
 - Estructura de proyecto web real
 
+## Demostracion
+
+![demo](./assets/demo.png)
+
 
 ## 🧩 Funcionalidades
 
